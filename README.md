@@ -2,7 +2,7 @@
 
 ## Student Information
 
-* **Name:** Khilan Mangukiya
+* **Name:** Feni Soni
 * **Enrollment Number:** 2054070500026
 * **Subject:** Data Analytics Techniques (DAT)
 * **Task:** Practical 6_7
